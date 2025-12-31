@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: blue;
+    width:80%;
+    margin: auto;
+    justify-content: center;
+    padding: 15px 0px;
+    box-shadow: 10px 8px 8px grey;
+    border-radius: 10px;
+}
+.flex-container img{
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+}
+.flex-container div {
+    flex-basis: 40%;
+    text-align: center;
+}
+.mama {
+    color: azure;
+    margin-left: 40px;
+}
+.flex-container2 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: blueviolet;
+    width:80%;
+    margin: auto;
+    justify-content: center;
+    padding: 15px 0px;
+    box-shadow: 10px 8px 8px grey;
+    border-radius: 20px;
+}
+.flex-container2 img{
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+}
+.koko {
+    color: aliceblue;
+    margin-left: 40px;
+}
+.flex-container2 div {
+    flex-basis: 40%;
+    text-align: center;
+}
+.flex-container3 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: darksalmon;
+    width:80%;
+    margin: auto;
+    justify-content: center;
+    padding: 15px 0px;
+    box-shadow: 10px 8px 8px grey;
+    border-radius: 20px;
+}
+.flex-container3 img{
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+}
+.nyima {
+    color: aliceblue;
+    margin-left: 40px;
+}
+.flex-container3 div {
+    flex-basis: 40%;
+    text-align: center;
+}
